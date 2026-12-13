@@ -1,9 +1,9 @@
 import os
 
 LINE = (
-    "Grandma's meatballs: 500g beef, one grated onion, bread soaked in "
-    "100ml milk, simmered 40 minutes in tomato sauce till glossy and "
-    "steaming; she rolls 24, counts 24, asks who took one."
+    "Grandma's meatballs sizzle, crusting dark before the sauce: 500g beef, "
+    "her one trick: bread soaked in 100ml milk, simmered 40 minutes in "
+    "tomato; she rolls 24, counts 24, asks who took one."
 )
 
 
